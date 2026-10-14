@@ -16,6 +16,8 @@
 | `last` | Shows recent login history | User, login time, source |
 | `lastlog` | Shows the last login for each user (if available) | Username and last login |
 | `sudo passwd -S username` | Shows password status for a user | Password status and last change |
+| `file ~ -name "10oct"` | Find the file in entire drive|  Find the file in entire drive |
+| `uptime` | Find all restart time
 
 ## Understanding `/etc/passwd`
 
